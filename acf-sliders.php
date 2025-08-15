@@ -17,8 +17,8 @@ class WPPress_ACF_WPPress_Sliders
 {
 	
 	function __construct() {
-		/* For ACF Pro 5+ */
-		add_action('acf/include_fields', array(&$this,
+		/* For ACF 5.0.0+ */
+		add_action('acf/include_field_types', array(&$this,
 			'register_fields'
 		));
 	}
